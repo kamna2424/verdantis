@@ -1,4 +1,4 @@
 # Task roadmap
 
 - [ ] Complete and visually verify the published-model comparison report.
-- [ ] Inspect the uploaded thesis PDF and create a Verdantis project document matching its format and structure.
+- [ ] Create and visually verify a Verdantis thesis-format PDF based on the uploaded reference.
